@@ -1,0 +1,6 @@
+{
+  "name": "Penilaian Akhir Semester Matematika Kelas X",
+  "description": "Aplikasi ujian online Penilaian Akhir Semester Matematika Kelas X dengan pengamanan anti-keluar halaman, verifikasi PIN, mode demo 5 soal, dan pengiriman otomatis ke Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

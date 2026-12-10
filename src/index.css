@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.exam-no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.math-serif {
+  font-family: "Cambria Math", "STIX Two Math", Georgia, "Times New Roman", serif;
+}
+
+@keyframes leaf-drift {
+  0% {
+    transform: translate3d(0, -8px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.72;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(28px, 64px, 0) rotate(26deg);
+    opacity: 0;
+  }
+}
+
+.animate-leaf-drift {
+  animation: leaf-drift 11s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-leaf-drift {
+    animation: none;
+    opacity: 0.45;
+  }
+}
